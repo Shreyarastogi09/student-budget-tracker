@@ -1,0 +1,580 @@
+/* ==========================================================================
+   Student Budget Tracker — Enterprise Modern Theme
+   ========================================================================== */
+
+/* ---------- Global ---------- */
+* {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", "Arial", sans-serif;
+}
+
+.root-container {
+    -fx-background-color: #f0f2f5;
+}
+
+/* ==========================================================================
+   LEFT BRAND PANEL
+   ========================================================================== */
+
+.brand-panel {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #0f2027, #203a43, #1a3a5c);
+    -fx-padding: 48 32;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 24, 0, 4, 0);
+}
+
+/* Circular "$" badge */
+.brand-icon {
+    -fx-font-size: 38;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+    -fx-background-color: rgba(255, 255, 255, 0.12);
+    -fx-background-radius: 100;
+    -fx-padding: 18 26;
+    -fx-alignment: center;
+}
+
+.brand-title {
+    -fx-font-size: 30;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.brand-title-accent {
+    -fx-font-size: 30;
+    -fx-font-weight: bold;
+    -fx-text-fill: #64b5f6;
+}
+
+.brand-subtitle {
+    -fx-font-size: 13;
+    -fx-text-fill: #90a4ae;
+    -fx-line-spacing: 4;
+}
+
+.brand-separator {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent rgba(255, 255, 255, 0.12) transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+/* Override the default Separator line colour */
+.brand-separator > .line {
+    -fx-border-color: rgba(255, 255, 255, 0.12);
+    -fx-border-width: 0 0 1 0;
+    -fx-background-color: transparent;
+}
+
+.brand-tagline {
+    -fx-font-size: 11;
+    -fx-text-fill: #607d8b;
+    -fx-font-style: italic;
+}
+
+
+/* ==========================================================================
+   RIGHT FORM PANEL
+   ========================================================================== */
+
+.form-panel {
+    -fx-background-color: #f0f2f5;
+    -fx-padding: 40;
+}
+
+/* Floating card that holds the form */
+.form-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 16;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.06), 24, 0, 0, 6);
+}
+
+
+/* ==========================================================================
+   FORM TYPOGRAPHY
+   ========================================================================== */
+
+.form-title {
+    -fx-font-size: 28;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0d1b2a;
+}
+
+.form-subtitle {
+    -fx-font-size: 14;
+    -fx-text-fill: #78909c;
+}
+
+.field-label {
+    -fx-font-size: 12;
+    -fx-font-weight: bold;
+    -fx-text-fill: #455a64;
+    -fx-padding: 4 0 4 2;
+}
+
+
+/* ==========================================================================
+   INPUT FIELDS
+   ========================================================================== */
+
+.auth-field {
+    -fx-background-color: #f5f7fa;
+    -fx-border-color: #dce3eb;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 11 16;
+    -fx-font-size: 14;
+    -fx-prompt-text-fill: #b0bec5;
+}
+
+.auth-field:focused {
+    -fx-border-color: #42a5f5;
+    -fx-background-color: #ffffff;
+    -fx-effect: dropshadow(gaussian, rgba(66, 165, 245, 0.18), 10, 0, 0, 0);
+}
+
+.auth-field:hover {
+    -fx-border-color: #90caf9;
+}
+
+
+/* ==========================================================================
+   ACTION BUTTON
+   ========================================================================== */
+
+.action-button {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 0%, #1e88e5, #1565c0);
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 15;
+    -fx-font-weight: bold;
+    -fx-padding: 13 32;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(21, 101, 192, 0.30), 12, 0, 0, 4);
+}
+
+.action-button:hover {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 0%, #1976d2, #0d47a1);
+    -fx-effect: dropshadow(gaussian, rgba(21, 101, 192, 0.45), 16, 0, 0, 6);
+}
+
+.action-button:pressed {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 0%, #1565c0, #0a3d91);
+    -fx-effect: dropshadow(gaussian, rgba(21, 101, 192, 0.18), 6, 0, 0, 2);
+}
+
+
+/* ==========================================================================
+   STATUS LABELS
+   ========================================================================== */
+
+.status-label {
+    -fx-font-size: 12;
+    -fx-padding: 4 0;
+    -fx-wrap-text: true;
+}
+
+.status-error {
+    -fx-text-fill: #e53935;
+}
+
+.status-success {
+    -fx-text-fill: #2e7d32;
+}
+
+
+/* ==========================================================================
+   TOGGLE (LOGIN ↔ REGISTER)
+   ========================================================================== */
+
+.toggle-text {
+    -fx-text-fill: #78909c;
+    -fx-font-size: 13;
+}
+
+.toggle-link {
+    -fx-text-fill: #1e88e5;
+    -fx-font-size: 13;
+    -fx-font-weight: bold;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+}
+
+.toggle-link:hover {
+    -fx-text-fill: #0d47a1;
+    -fx-underline: true;
+}
+
+.toggle-link:visited {
+    -fx-text-fill: #1e88e5;
+}
+
+
+/* ==========================================================================
+   DASHBOARD — SIDEBAR
+   ========================================================================== */
+
+.sidebar {
+    -fx-background-color: linear-gradient(from 0% 0% to 0% 100%, #0f2027, #1a2a3a);
+    -fx-pref-width: 230;
+    -fx-min-width: 230;
+    -fx-max-width: 230;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.30), 20, 0, 4, 0);
+}
+
+.sidebar-header {
+    -fx-background-color: rgba(255, 255, 255, 0.04);
+    -fx-padding: 28 20 20 20;
+}
+
+.sidebar-avatar {
+    -fx-font-size: 28;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #1e88e5, #1565c0);
+    -fx-background-radius: 100;
+    -fx-padding: 12 18;
+    -fx-alignment: center;
+}
+
+.sidebar-user-name {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 16;
+    -fx-font-weight: bold;
+}
+
+.sidebar-user-subtitle {
+    -fx-text-fill: #607d8b;
+    -fx-font-size: 11;
+}
+
+.sidebar-separator {
+    -fx-background-color: transparent;
+}
+
+.sidebar-separator > .line {
+    -fx-border-color: rgba(255, 255, 255, 0.08);
+    -fx-border-width: 0 0 1 0;
+    -fx-background-color: transparent;
+}
+
+.sidebar-section-label {
+    -fx-text-fill: #546e7a;
+    -fx-font-size: 10;
+    -fx-font-weight: bold;
+    -fx-padding: 4 24 8 24;
+}
+
+.sidebar-nav-item {
+    -fx-text-fill: #90a4ae;
+    -fx-font-size: 14;
+    -fx-padding: 11 24;
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+    -fx-alignment: CENTER_LEFT;
+    -fx-background-radius: 0;
+    -fx-border-radius: 0;
+}
+
+.sidebar-nav-item:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.06);
+    -fx-text-fill: #e0e0e0;
+}
+
+.sidebar-nav-active {
+    -fx-background-color: rgba(30, 136, 229, 0.15);
+    -fx-text-fill: #64b5f6;
+    -fx-border-color: transparent transparent transparent #42a5f5;
+    -fx-border-width: 0 0 0 3;
+}
+
+.sidebar-logout {
+    -fx-text-fill: #e57373;
+    -fx-font-size: 13;
+    -fx-padding: 11 24;
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+    -fx-alignment: CENTER_LEFT;
+    -fx-background-radius: 0;
+}
+
+.sidebar-logout:hover {
+    -fx-background-color: rgba(229, 115, 115, 0.10);
+    -fx-text-fill: #ef5350;
+}
+
+
+/* ==========================================================================
+   DASHBOARD — SCROLL PANE
+   ========================================================================== */
+
+.dashboard-scroll {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-color: transparent;
+}
+
+.dashboard-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+/* Hide the scrollbar track for a cleaner look */
+.dashboard-scroll > .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 8;
+}
+
+.dashboard-scroll > .scroll-bar:vertical > .thumb {
+    -fx-background-color: rgba(0, 0, 0, 0.15);
+    -fx-background-radius: 4;
+}
+
+.dashboard-scroll > .scroll-bar:vertical > .thumb:hover {
+    -fx-background-color: rgba(0, 0, 0, 0.25);
+}
+
+
+/* ==========================================================================
+   DASHBOARD — CONTENT AREA
+   ========================================================================== */
+
+.dashboard-content {
+    -fx-background-color: #f0f2f5;
+    -fx-padding: 32;
+}
+
+.page-title {
+    -fx-font-size: 26;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0d1b2a;
+}
+
+
+/* ==========================================================================
+   DASHBOARD — SUMMARY CARDS
+   ========================================================================== */
+
+.summary-card {
+    -fx-background-radius: 14;
+}
+
+/* Coloured top-strip effect via layered backgrounds */
+.income-card {
+    -fx-background-color: #2e7d32, #ffffff;
+    -fx-background-insets: 0, 3 0 0 0;
+    -fx-background-radius: 14;
+    -fx-effect: dropshadow(gaussian, rgba(46, 125, 50, 0.10), 14, 0, 0, 4);
+}
+
+.expense-card {
+    -fx-background-color: #e53935, #ffffff;
+    -fx-background-insets: 0, 3 0 0 0;
+    -fx-background-radius: 14;
+    -fx-effect: dropshadow(gaussian, rgba(229, 57, 53, 0.10), 14, 0, 0, 4);
+}
+
+.balance-card {
+    -fx-background-color: #1565c0, #ffffff;
+    -fx-background-insets: 0, 3 0 0 0;
+    -fx-background-radius: 14;
+    -fx-effect: dropshadow(gaussian, rgba(21, 101, 192, 0.10), 14, 0, 0, 4);
+}
+
+.summary-card-title {
+    -fx-text-fill: #78909c;
+    -fx-font-size: 11;
+    -fx-font-weight: bold;
+}
+
+.summary-card-value {
+    -fx-font-size: 28;
+    -fx-font-weight: bold;
+}
+
+.income-value  { -fx-text-fill: #2e7d32; }
+.expense-value { -fx-text-fill: #e53935; }
+.balance-value { -fx-text-fill: #1565c0; }
+
+
+/* ==========================================================================
+   DASHBOARD — SECTION CARDS
+   ========================================================================== */
+
+.section-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 14;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.06), 18, 0, 0, 5);
+}
+
+.section-title {
+    -fx-font-size: 16;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0d1b2a;
+}
+
+.section-separator > .line {
+    -fx-border-color: #e8ecf1;
+    -fx-border-width: 0 0 1 0;
+}
+
+
+/* ==========================================================================
+   DASHBOARD — PIE CHART
+   ========================================================================== */
+
+.dashboard-chart {
+    -fx-padding: 4;
+    -fx-legend-side: bottom;
+}
+
+.dashboard-chart > .chart-title {
+    -fx-font-size: 13;
+    -fx-text-fill: #78909c;
+    -fx-font-style: italic;
+}
+
+/* Curated chart colour palette */
+.default-color0.chart-pie { -fx-pie-color: #42a5f5; }
+.default-color1.chart-pie { -fx-pie-color: #66bb6a; }
+.default-color2.chart-pie { -fx-pie-color: #ffa726; }
+.default-color3.chart-pie { -fx-pie-color: #ab47bc; }
+.default-color4.chart-pie { -fx-pie-color: #ef5350; }
+.default-color5.chart-pie { -fx-pie-color: #26c6da; }
+.default-color6.chart-pie { -fx-pie-color: #8d6e63; }
+.default-color7.chart-pie { -fx-pie-color: #78909c; }
+
+/* Legend swatches match pie colours */
+.default-color0.chart-legend-item-symbol { -fx-background-color: #42a5f5; }
+.default-color1.chart-legend-item-symbol { -fx-background-color: #66bb6a; }
+.default-color2.chart-legend-item-symbol { -fx-background-color: #ffa726; }
+.default-color3.chart-legend-item-symbol { -fx-background-color: #ab47bc; }
+.default-color4.chart-legend-item-symbol { -fx-background-color: #ef5350; }
+.default-color5.chart-legend-item-symbol { -fx-background-color: #26c6da; }
+.default-color6.chart-legend-item-symbol { -fx-background-color: #8d6e63; }
+.default-color7.chart-legend-item-symbol { -fx-background-color: #78909c; }
+
+
+/* ==========================================================================
+   DASHBOARD — TABLE VIEW
+   ========================================================================== */
+
+.dashboard-table {
+    -fx-background-color: transparent;
+    -fx-border-color: #e0e6ed;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-background-insets: 0;
+}
+
+.dashboard-table .column-header-background {
+    -fx-background-color: #f5f7fa;
+    -fx-background-radius: 10 10 0 0;
+}
+
+.dashboard-table .column-header {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent #e0e6ed transparent;
+    -fx-padding: 10 12;
+}
+
+.dashboard-table .column-header .label {
+    -fx-font-weight: bold;
+    -fx-font-size: 12;
+    -fx-text-fill: #455a64;
+}
+
+.dashboard-table .table-cell {
+    -fx-padding: 10 12;
+    -fx-font-size: 13;
+    -fx-text-fill: #37474f;
+}
+
+.dashboard-table .table-row-cell:odd {
+    -fx-background-color: #fafbfc;
+}
+
+.dashboard-table .table-row-cell:even {
+    -fx-background-color: #ffffff;
+}
+
+.dashboard-table .table-row-cell:selected {
+    -fx-background-color: #e3f2fd;
+}
+
+.dashboard-table .table-row-cell:selected .table-cell {
+    -fx-text-fill: #0d47a1;
+}
+
+.table-placeholder {
+    -fx-text-fill: #90a4ae;
+    -fx-font-size: 13;
+    -fx-font-style: italic;
+}
+
+
+/* ==========================================================================
+   DASHBOARD — FORM FIELDS (inside section cards)
+   ========================================================================== */
+
+.dashboard-field {
+    -fx-background-color: #f5f7fa;
+    -fx-border-color: #dce3eb;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 9 14;
+    -fx-font-size: 13;
+    -fx-prompt-text-fill: #b0bec5;
+}
+
+.dashboard-field:focused {
+    -fx-border-color: #42a5f5;
+    -fx-background-color: #ffffff;
+    -fx-effect: dropshadow(gaussian, rgba(66, 165, 245, 0.15), 8, 0, 0, 0);
+}
+
+.dashboard-combo {
+    -fx-background-color: #f5f7fa;
+    -fx-border-color: #dce3eb;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 4 8;
+    -fx-font-size: 13;
+}
+
+.dashboard-combo:focused {
+    -fx-border-color: #42a5f5;
+    -fx-background-color: #ffffff;
+}
+
+.dashboard-combo .list-cell {
+    -fx-font-size: 13;
+    -fx-padding: 6 12;
+}
+
+
+/* ==========================================================================
+   DASHBOARD — DELETE BUTTON
+   ========================================================================== */
+
+.delete-button {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #e53935;
+    -fx-font-size: 12;
+    -fx-font-weight: bold;
+    -fx-padding: 8 16;
+    -fx-border-color: #e53935;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.delete-button:hover {
+    -fx-background-color: #ffebee;
+    -fx-effect: dropshadow(gaussian, rgba(229, 57, 53, 0.15), 8, 0, 0, 2);
+}
+
+.delete-button:pressed {
+    -fx-background-color: #ffcdd2;
+}
+
